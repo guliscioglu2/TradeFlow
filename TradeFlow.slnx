@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/TradeFlow.API/TradeFlow.API.csproj" />
+    <Project Path="backend/TradeFlow.Application/TradeFlow.Application.csproj" />
+    <Project Path="backend/TradeFlow.Domain/TradeFlow.Domain.csproj" />
+    <Project Path="backend/TradeFlow.Infrastructure/TradeFlow.Infrastructure.csproj" />
+  </Folder>
+</Solution>
